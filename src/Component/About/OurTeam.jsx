@@ -11,7 +11,13 @@ export default function OurTeam() {
   return (
     <section className="py-20 bg-[#0a0a0a]">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="text-center mb-16"></div>
+        <div className="text-center mb-16">
+          <div className="before-label rounded-full py-2 px-4 text-sm font-medium bg-[#f973161a] border border-[#f973164d] inline-flex items-center gap-2 mb-6 animate-fade-in ">
+            <span className="text-sm font-medium text-orange-500">فريقنا</span>
+          </div>
+          <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">تعرف على كتابنا</h2>
+          <p className="text-lg text-neutral-400 max-w-2xl mx-auto">فريقنا من المصورين والكتاب ذوي الخبرة شغوفون بمشاركة معرفتهم مع المجتمع.</p>
+        </div>
         <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
           {authors.map((author) => (
             <Card
@@ -41,15 +47,21 @@ export default function OurTeam() {
                   <a
                     href="#"
                     className="w-9 h-9 bg-[#262626] rounded-lg flex items-center justify-center text-neutral-500 hover:bg-orange-500 hover:text-white transition-colors"
-                  ><FaTwitter/></a>
+                  >
+                    <FaTwitter />
+                  </a>
                   <a
                     href="#"
                     className="w-9 h-9 bg-[#262626] rounded-lg flex items-center justify-center text-neutral-500 hover:bg-orange-500 hover:text-white transition-colors"
-                  ><FaGithub/></a>
+                  >
+                    <FaGithub />
+                  </a>
                   <a
                     href="#"
                     className="w-9 h-9 bg-[#262626] rounded-lg flex items-center justify-center text-neutral-500 hover:bg-orange-500 hover:text-white transition-colors"
-                  ><FaLinkedinIn/></a>
+                  >
+                    <FaLinkedinIn />
+                  </a>
                 </div>
               </div>
             </Card>
