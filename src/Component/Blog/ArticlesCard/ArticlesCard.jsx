@@ -3,7 +3,7 @@ import { ChevronLeft, Clock } from "lucide-react";
 
 export default function ArticleCard({ post }) {
   return (
-    <Card className="[&>div]:p-0! [&>div]max-w-sm group mx-6 mt-6 overflow-hidden bg-[#161616] border border-[#262626] rounded-xl shadow-none hover:-translate-y-1 duration-500 ">
+    <Card className="[&>div]:p-0! [&>div]max-w-sm group mx-6 overflow-hidden bg-[#161616] border border-[#262626] rounded-xl shadow-none hover:-translate-y-1 duration-500 ">
       <a href="">
         <div className="relative overflow-hidden">
           <img

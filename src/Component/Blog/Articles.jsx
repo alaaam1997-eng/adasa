@@ -1,4 +1,4 @@
-import { Search } from "lucide-react";
+import { LayoutGrid, Search, TextAlignJustify } from "lucide-react";
 import data from "../../posts.json";
 import ArticleCard from "./ArticlesCard/ArticlesCard";
 export default function Articles() {
@@ -23,7 +23,7 @@ export default function Articles() {
           </div>
         </div>
       </div>
-    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 scroll-mt-36.5">
+    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-12 scroll-mt-36.5">
       <div className="mb-8 flex items-center justify-between">
         <p className="text-neutral-400">
           عرض 
@@ -32,7 +32,8 @@ export default function Articles() {
         </p>
         <div className="flex items-center gap-2">
           <div className="flex items-center bg-[#161616] border border-[#262626] rounded-xl p-1">
-
+            <button className="p-2 rounded-lg transition-all duration-300 bg-orange-500 text-white"><LayoutGrid className="w-5 h-5" /></button>
+            <button className="p-2 rounded-lg transition-all duration-300 text-neutral-400 hover:text-white"><TextAlignJustify className="w-5 h-5"/></button>
           </div>
         </div>
       </div>

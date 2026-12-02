@@ -5,7 +5,10 @@ import Footer from "./Footer/Footer"
 export default function MainLayout() {
   return <>
   <Navbar/>
+  <main className="grow pt-20">
+
   <Outlet/>
+  </main>
   <Footer/>
 
   </>

@@ -3,7 +3,7 @@ import { Newspaper } from "lucide-react";
 export default function HeroBlog() {
   return (<>
   
-    <div className="relative pt-20 overflow-hidden">
+    <div className="relative overflow-hidden">
       <div className="absolute inset-0 bg-[#0a0a0a]"></div>
       <div className="absolute inset-0 bg-[linear-gradient(rgba(38,38,38,0.5)_1px,transparent_1px),linear-gradient(90deg,rgba(38,38,38,0.5)_1px,transparent_1px)] bg-size-[60px_60px]"></div>
       <div className="absolute inset-0">
