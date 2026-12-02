@@ -4,11 +4,11 @@ import HeroBlog from "../../Component/Blog/HeroBlog";
 export default function Blog() {
   return (
     <>
-    <div className="min-h-screen bg-[#0a0a0a]">
+    <section className="min-h-screen bg-[#0a0a0a]">
 
       <HeroBlog />
       <Articles />
-    </div>
+    </section>
     </>
   );
 }

@@ -4,7 +4,7 @@ import ArticleCard from "./ArticlesCard/ArticlesCard";
 export default function Articles() {
   return (
     <>
-      <div className="sticky top-20 z-40 bg-[#0a0a0a]/90 backdrop-blur-xl border-b border-[#262626]">
+    <div className="sticky top-20 z-40 bg-[#0a0a0a]/90 backdrop-blur-xl border-b border-[#262626]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
           <div className="w-full">
             <div className="w-full h-13 bg-[#161616] border border-[#262626] rounded-xl flex items-center px-5 gap-4 focus-within:border-orange-500 transition-all">
@@ -23,6 +23,20 @@ export default function Articles() {
           </div>
         </div>
       </div>
+    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 scroll-mt-36.5">
+      <div className="mb-8 flex items-center justify-between">
+        <p className="text-neutral-400">
+          عرض 
+          <span className="font-bold text-white"> 28 </span>
+           مقالات
+        </p>
+        <div className="flex items-center gap-2">
+          <div className="flex items-center bg-[#161616] border border-[#262626] rounded-xl p-1">
+
+          </div>
+        </div>
+      </div>
+    </div>
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
         {data.posts.slice(0, 6).map((post) => (
           <ArticleCard key={post.id} post={post} />
