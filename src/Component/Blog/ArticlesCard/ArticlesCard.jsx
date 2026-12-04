@@ -21,10 +21,17 @@ export default function ArticleCard({ post }) {
         <div className="p-6">
           <div className="flex items-center gap-3 text-sm text-neutral-500 mb-3">
             <span className="flex items-center gap-1">
-              <Clock className="w-4 h-4" />8 دقائق للقراءة
+              <Clock className="w-4 h-4" />
+              {post.readTime}
             </span>
             <span className="w-1 h-1 bg-neutral-600 rounded-full"></span>
-            <span>١٥ يناير ٢٠٢٦</span>
+            <span>
+              {new Date(post.date).toLocaleDateString("ar-EG", {
+                year: "numeric",
+                month: "long",
+                day: "numeric",
+              })}
+            </span>
           </div>
           <h5 className="text-xl font-bold text-white mb-3 group-hover:text-orange-500 transition-colors duration-300 line-clamp-2 leading-tight">
             {post.title}
