@@ -37,13 +37,13 @@ export default function Articles() {
           </div>
         </div>
       </div>
-    </div>
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
         {data.posts.slice(0, 6).map((post) => (
           <ArticleCard key={post.id} post={post} />
         ))}
 
       </div>
+    </div>
     </>
   );
 }
