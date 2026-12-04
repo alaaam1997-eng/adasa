@@ -22,12 +22,12 @@ export default function articlesHome() {
             <a href="/blog" className="group inline-flex items-center gap-2 px-5 py-2.5 bg-linear-to-r from-orange-500 to-orange-600 text-white rounded-xl font-medium transition-all duration-300 hover:-translate-y-0.5">عرض الكل
             <ChevronLeft className="w-4 h-4 group-hover:-translate-x-1 transition-transform" />
             </a>
+          </div>
             <div className="space-y-8 w-full">
               {data.posts.slice(0, 3).map((post) => (
                 <ArticleCardHome key={post.id} post={post} />
               ))}
             </div>
-          </div>
         </div>
       </section>
     </>
