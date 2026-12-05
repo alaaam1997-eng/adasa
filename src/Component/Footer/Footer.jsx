@@ -120,36 +120,36 @@ export default function Footer() {
 
             <ul className="space-y-5 text-neutral-500 text-sm">
               <li>
-                <a
-                  href="#"
+                <Link
+                  to="/blog" state={{ category: "إضاءة" }}
                   className="text-sm text-neutral-500 hover:text-orange-500 transition-colors duration-300 flex items-center gap-2 group"
                 >
                   إضاءة
-                </a>
+                </Link>
               </li>
               <li>
-                <a
-                  href="#"
+                <Link
+                  to="/blog" state={{ category: "بورتريه" }}
                   className="text-sm text-neutral-500 hover:text-orange-500 transition-colors duration-300 flex items-center gap-2 group"
                 >
                   بورتريه
-                </a>
+                </Link>
               </li>
               <li>
-                <a
-                  href="#"
+                <Link
+                  to="/blog" state={{ category: "مناظر طبيعية" }}
                   className="text-sm text-neutral-500 hover:text-orange-500 transition-colors duration-300 flex items-center gap-2 group"
                 >
                   مناظر طبيعية
-                </a>
+                </Link>
               </li>
               <li>
-                <a
-                  href="#"
+                <Link
+                  to="/blog" state={{ category: "تقنيات" }}
                   className="text-sm text-neutral-500 hover:text-orange-500 transition-colors duration-300 flex items-center gap-2 group"
                 >
                   تقنيات
-                </a>
+                </Link>
               </li>
             </ul>
           </div>
@@ -191,14 +191,14 @@ export default function Footer() {
 
             <div className="flex items-center gap-8 text-sm text-neutral-600">
               <a
-                href="#"
+                to="/blog" state={{ category: "إضاءة" }}
                 className="text-sm text-neutral-600 hover:text-orange-500 transition-colors duration-300 flex items-center gap-2 group"
               >
                 سياسة الخصوصية
               </a>
 
               <a
-                href="#"
+                to="/blog" state={{ category: "إضاءة" }}
                 className="text-sm text-neutral-600 hover:text-orange-500 transition-colors duration-300 flex items-center gap-2 group"
               >
                 شروط الخدمة

@@ -5,15 +5,23 @@ import {
   Search,
   TextAlignJustify,
 } from "lucide-react";
+import { useLocation } from "react-router-dom";
 import data from "../../posts.json";
 import { useState } from "react";
 import ArticleCard from "./ArticlesCard/ArticlesCard";
 export default function Articles() {
-  const [activeCategory, setActiveCategory] = useState("جميع المقالات");
-  const filteredPosts =
-    activeCategory === "جميع المقالات"
-      ? data.posts
-      : data.posts.filter((post) => post.category === activeCategory);
+
+  const location = useLocation();
+
+const [activeCategory, setActiveCategory] = useState(
+  location.state?.category || "جميع المقالات"
+);
+ const filteredPosts =
+  activeCategory === "جميع المقالات"
+    ? data.posts
+    : data.posts.filter(
+        (post) => post.category === activeCategory
+      );
   const [currentPage, setCurrentPage] = useState(1);
 
   const articlesPerPage = 6;
@@ -114,7 +122,7 @@ export default function Articles() {
         <div className="mb-8 flex items-center justify-between">
           <p className="text-neutral-400">
             عرض
-            <span className="font-bold text-white"> 28 </span>
+            <span className="font-bold text-white"> {filteredPosts.length} </span>
             مقالات
           </p>
           <div className="flex items-center gap-2">
