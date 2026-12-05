@@ -6,13 +6,20 @@ import {
   TextAlignJustify,
 } from "lucide-react";
 import { useLocation } from "react-router-dom";
+import { useEffect } from "react";
 import data from "../../posts.json";
 import { useState } from "react";
 import ArticleCard from "./ArticlesCard/ArticlesCard";
 export default function Articles() {
 
-  const location = useLocation();
+const location = useLocation();
 
+useEffect(() => {
+  window.scrollTo({
+    top: 0,
+    behavior: "smooth",
+  });
+}, [location]);
 const [activeCategory, setActiveCategory] = useState(
   location.state?.category || "جميع المقالات"
 );
