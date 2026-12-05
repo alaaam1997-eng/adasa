@@ -31,12 +31,11 @@ export default function Articles() {
       <div className="sticky top-20 z-40 bg-[#0a0a0a]/90 backdrop-blur-xl border-b border-[#262626]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
           <div className="flex flex-col md:flex-row justify-between items-center gap-4">
-            <div className="w-full h-13 bg-[#161616] border border-[#262626] rounded-xl flex items-center px-5 gap-4 focus-within:border-orange-500 transition-all">
+            <div className="w-full relative md:w-80 h-13 bg-[#161616] border border-[#262626] rounded-xl flex items-center px-5 gap-4 focus-within:border-orange-500 transition-all">
               <input
                 type="search"
                 placeholder="ابحث في المقالات..."
-                className="w-full h-full bg-transparent border-none outline-none text-white text-right placeholder:text-[#777777]
-    focus:ring-orange-500"
+                className="w-full h-full bg-transparent border-none outline-none text-white text-right placeholder:text-[#777777] focus:ring-orange-500"
               />
               <Search
                 size={18}
@@ -44,21 +43,8 @@ export default function Articles() {
                 className="text-[#777777] shrink-0"
               />
             </div>
-            <div className="relative w-full md:w-80">
+            <div className="flex flex-wrap justify-center gap-2">
               <div className="flex flex-wrap justify-center gap-2">
-                {/* <button
-                  onClick={() => {
-                    setActiveCategory("تصوير");
-                    setCurrentPage(1);
-                  }}
-                  className={`px-4 py-2 rounded-xl text-sm font-medium transition-all duration-300 ${
-                    activeCategory === "تصوير"
-                      ? "bg-linear-to-r from-orange-500 to-orange-600 text-white"
-                      : "bg-[#161616] text-neutral-400 border border-[#262626] hover:border-orange-500/30"
-                  }`}
-                >
-                  تصوير
-                </button> */}
                 <button
                   className={`px-4 py-2 rounded-xl text-sm font-medium transition-all duration-300 ${
                     activeCategory === "جميع المقالات"
