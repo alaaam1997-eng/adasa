@@ -32,7 +32,7 @@ export default function SelectedArticle() {
               <ChevronLeft className="grid md:grid-cols-2 lg:grid-cols-3 gap-8" />
             </a>
           </div>
-          <div className="space-y-8 w-full">
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
             {data.posts.slice(3, 6).map((post) => (
               <ArticleCard key={post.id} post={post} />
             ))}

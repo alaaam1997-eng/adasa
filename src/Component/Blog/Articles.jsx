@@ -9,9 +9,9 @@ import data from "../../posts.json";
 import { useState } from "react";
 import ArticleCard from "./ArticlesCard/ArticlesCard";
 export default function Articles() {
-  const [activeCategory, setActiveCategory] = useState("الكل");
+  const [activeCategory, setActiveCategory] = useState("جميع المقالات");
   const filteredPosts =
-    activeCategory === "الكل"
+    activeCategory === "جميع المقالات"
       ? data.posts
       : data.posts.filter((post) => post.category === activeCategory);
   const [currentPage, setCurrentPage] = useState(1);
@@ -129,9 +129,6 @@ export default function Articles() {
           </div>
         </div>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-          {filteredPosts.map((post) => (
-            <ArticleCard key={post.id} post={post} />
-          ))}
           {currentArticles.map((post) => (
             <ArticleCard key={post.id} post={post} />
           ))}
