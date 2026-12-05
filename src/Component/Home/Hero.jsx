@@ -28,8 +28,8 @@ export default function Hero() {
             انغمس في أسرار المحترفين ونصائح عملية لتطوير مهاراتك في التصوير.
           </p>
           <div className="flex flex-col sm:flex-row justify-center gap-4 mb-16">
-            <a
-              href="\blog"
+            <Link
+              to="\blog"
               className="btn-primary inline-flex items-center justify-center gap-2 group hover:-translate-y-0.5"
             >
               <span>استكشف المقالات</span>
@@ -48,9 +48,9 @@ export default function Hero() {
                 <path d="M6 8L2 12L6 16" />
                 <path d="M2 12H22" />
               </svg>
-            </a>
-            <a
-              href="\about"
+            </Link>
+            <Link   
+              to="\about"
               className="text-white font-bold border border-[#333] duration-300 hover:text-[#f97316] hover:border-[#f97316] hover:bg-[#f973161a] rounded-full px-8 py-4 inline-flex items-center justify-center gap-2 group"
             >
               <svg
@@ -70,7 +70,7 @@ export default function Hero() {
                 <line x1="12" x2="12.01" y1="16" y2="16" />
               </svg>{" "}
               <span>اعرف المزيد</span>
-            </a>
+            </Link>
           </div>
           <div className="grid grid-cols-2 md:grid-cols-4 gap-4 max-w-3xl mx-auto">
             <div className="bg-[#161616cc] rounded-3xl border border-[#262626] p-4 hover:scale-105 transition-transform duration-300">
